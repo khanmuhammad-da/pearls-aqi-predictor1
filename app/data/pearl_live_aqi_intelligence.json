@@ -4,7 +4,7 @@
   "dashboard": {
     "name": "Pearl Intelligence Dashboard",
     "type": "Live Production Intelligence",
-    "generated_at": "2026-12-18T01:15:55.488488+00:00"
+    "generated_at": "2026-12-18T06:58:57.595042+00:00"
   },
   "location": {
     "city": "Lahore",
@@ -19,7 +19,7 @@
   },
   "data_freshness": {
     "status": "FRESH",
-    "checked_at": "2026-12-18T01:15:55.488488+00:00",
+    "checked_at": "2026-12-18T06:58:57.595042+00:00",
     "observed_at": "2026-12-18T00:00",
     "source": "Open-Meteo Air Quality API"
   },
