@@ -5,7 +5,7 @@
     "step": 23,
     "target": "us_aqi",
     "forecast_horizon": 72,
-    "generated_at": "2026-12-23T03:32:14.274046+00:00",
+    "generated_at": "2026-12-23T11:14:10.088643+00:00",
     "data_source": "Open-Meteo Air Quality API"
   },
   "location": {
@@ -28,11 +28,11 @@
     "timestamp": "2026-12-23T00:00"
   },
   "forecast": {
-    "min": 165.0,
-    "max": 397.0,
-    "mean": 275.8611111111111,
-    "median": 251.5,
-    "trend": "falling",
+    "min": 174.0,
+    "max": 414.0,
+    "mean": 285.81944444444446,
+    "median": 262.0,
+    "trend": "stable",
     "start": "2026-12-23T00:00",
     "end": "2026-12-25T23:00",
     "records": [
@@ -73,152 +73,152 @@
       },
       {
         "timestamp": "2026-12-23T07:00",
-        "aqi": 207.0,
+        "aqi": 206.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T08:00",
-        "aqi": 210.0,
+        "aqi": 209.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T09:00",
-        "aqi": 213.0,
+        "aqi": 211.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T10:00",
-        "aqi": 217.0,
+        "aqi": 216.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T11:00",
-        "aqi": 223.0,
+        "aqi": 220.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T12:00",
-        "aqi": 227.0,
+        "aqi": 223.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T13:00",
-        "aqi": 230.0,
+        "aqi": 226.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T14:00",
-        "aqi": 232.0,
+        "aqi": 228.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T15:00",
-        "aqi": 234.0,
+        "aqi": 230.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T16:00",
-        "aqi": 236.0,
+        "aqi": 232.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T17:00",
-        "aqi": 239.0,
+        "aqi": 234.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T18:00",
-        "aqi": 242.0,
+        "aqi": 237.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T19:00",
-        "aqi": 246.0,
+        "aqi": 241.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T20:00",
-        "aqi": 252.0,
+        "aqi": 247.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T21:00",
-        "aqi": 258.0,
+        "aqi": 253.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T22:00",
-        "aqi": 265.0,
+        "aqi": 260.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-23T23:00",
-        "aqi": 273.0,
+        "aqi": 268.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-24T00:00",
-        "aqi": 281.0,
+        "aqi": 275.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-24T01:00",
-        "aqi": 289.0,
+        "aqi": 283.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-24T02:00",
-        "aqi": 297.0,
+        "aqi": 291.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-24T03:00",
-        "aqi": 311.0,
-        "category": "Hazardous"
+        "aqi": 299.0,
+        "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-24T04:00",
-        "aqi": 328.0,
+        "aqi": 313.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T05:00",
-        "aqi": 344.0,
+        "aqi": 328.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T06:00",
-        "aqi": 357.0,
+        "aqi": 341.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T07:00",
-        "aqi": 369.0,
+        "aqi": 354.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T08:00",
-        "aqi": 379.0,
+        "aqi": 365.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T09:00",
-        "aqi": 387.0,
+        "aqi": 373.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T10:00",
-        "aqi": 390.0,
+        "aqi": 379.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T11:00",
-        "aqi": 391.0,
+        "aqi": 385.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T12:00",
-        "aqi": 393.0,
+        "aqi": 390.0,
         "category": "Hazardous"
       },
       {
@@ -228,172 +228,172 @@
       },
       {
         "timestamp": "2026-12-24T14:00",
-        "aqi": 397.0,
+        "aqi": 400.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T15:00",
-        "aqi": 397.0,
+        "aqi": 404.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T16:00",
-        "aqi": 397.0,
+        "aqi": 406.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T17:00",
-        "aqi": 396.0,
+        "aqi": 409.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T18:00",
-        "aqi": 395.0,
+        "aqi": 412.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T19:00",
-        "aqi": 394.0,
+        "aqi": 413.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T20:00",
-        "aqi": 391.0,
+        "aqi": 414.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T21:00",
-        "aqi": 386.0,
+        "aqi": 413.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T22:00",
-        "aqi": 378.0,
+        "aqi": 411.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-24T23:00",
-        "aqi": 367.0,
+        "aqi": 406.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-25T00:00",
-        "aqi": 354.0,
+        "aqi": 399.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-25T01:00",
-        "aqi": 339.0,
+        "aqi": 389.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-25T02:00",
-        "aqi": 323.0,
+        "aqi": 375.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-25T03:00",
-        "aqi": 304.0,
+        "aqi": 359.0,
         "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-25T04:00",
-        "aqi": 292.0,
-        "category": "Very Unhealthy"
+        "aqi": 341.0,
+        "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-25T05:00",
-        "aqi": 281.0,
-        "category": "Very Unhealthy"
+        "aqi": 323.0,
+        "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-25T06:00",
-        "aqi": 271.0,
-        "category": "Very Unhealthy"
+        "aqi": 306.0,
+        "category": "Hazardous"
       },
       {
         "timestamp": "2026-12-25T07:00",
-        "aqi": 261.0,
+        "aqi": 293.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-25T08:00",
-        "aqi": 251.0,
+        "aqi": 283.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-25T09:00",
-        "aqi": 242.0,
+        "aqi": 274.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-25T10:00",
-        "aqi": 233.0,
+        "aqi": 264.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-25T11:00",
-        "aqi": 225.0,
+        "aqi": 256.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-25T12:00",
-        "aqi": 218.0,
+        "aqi": 248.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-25T13:00",
-        "aqi": 212.0,
+        "aqi": 241.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-25T14:00",
-        "aqi": 207.0,
+        "aqi": 235.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-25T15:00",
-        "aqi": 202.0,
+        "aqi": 229.0,
         "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-25T16:00",
-        "aqi": 199.0,
-        "category": "Unhealthy"
+        "aqi": 224.0,
+        "category": "Very Unhealthy"
       },
       {
         "timestamp": "2026-12-25T17:00",
+        "aqi": 218.0,
+        "category": "Very Unhealthy"
+      },
+      {
+        "timestamp": "2026-12-25T18:00",
+        "aqi": 211.0,
+        "category": "Very Unhealthy"
+      },
+      {
+        "timestamp": "2026-12-25T19:00",
+        "aqi": 202.0,
+        "category": "Very Unhealthy"
+      },
+      {
+        "timestamp": "2026-12-25T20:00",
         "aqi": 195.0,
         "category": "Unhealthy"
       },
       {
-        "timestamp": "2026-12-25T18:00",
-        "aqi": 191.0,
-        "category": "Unhealthy"
-      },
-      {
-        "timestamp": "2026-12-25T19:00",
-        "aqi": 186.0,
-        "category": "Unhealthy"
-      },
-      {
-        "timestamp": "2026-12-25T20:00",
-        "aqi": 181.0,
-        "category": "Unhealthy"
-      },
-      {
         "timestamp": "2026-12-25T21:00",
-        "aqi": 175.0,
+        "aqi": 188.0,
         "category": "Unhealthy"
       },
       {
         "timestamp": "2026-12-25T22:00",
-        "aqi": 170.0,
+        "aqi": 180.0,
         "category": "Unhealthy"
       },
       {
         "timestamp": "2026-12-25T23:00",
-        "aqi": 165.0,
+        "aqi": 174.0,
         "category": "Unhealthy"
       }
     ]
@@ -404,7 +404,7 @@
     "dashboard": {
       "name": "Pearl Intelligence Dashboard",
       "type": "Live Production Intelligence",
-      "generated_at": "2026-12-23T03:32:14.274046+00:00"
+      "generated_at": "2026-12-23T11:14:10.088643+00:00"
     },
     "location": {
       "city": "Lahore",
@@ -419,7 +419,7 @@
     },
     "data_freshness": {
       "status": "FRESH",
-      "checked_at": "2026-12-23T03:32:14.274046+00:00",
+      "checked_at": "2026-12-23T11:14:10.088643+00:00",
       "observed_at": "2026-12-23T00:00",
       "source": "Open-Meteo Air Quality API"
     },
@@ -508,12 +508,12 @@
     "forecast": {
       "available": true,
       "rows": 72,
-      "minimum": 165.0,
-      "maximum": 397.0,
-      "mean": 275.8611111111111,
-      "median": 251.5,
+      "minimum": 174.0,
+      "maximum": 414.0,
+      "mean": 285.81944444444446,
+      "median": 262.0,
       "category": "Very Unhealthy",
-      "trend": "falling",
+      "trend": "stable",
       "start": "2026-12-23T00:00",
       "end": "2026-12-25T23:00",
       "series": [
@@ -554,152 +554,152 @@
         },
         {
           "timestamp": "2026-12-23T07:00",
-          "aqi": 207.0,
+          "aqi": 206.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T08:00",
-          "aqi": 210.0,
+          "aqi": 209.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T09:00",
-          "aqi": 213.0,
+          "aqi": 211.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T10:00",
-          "aqi": 217.0,
+          "aqi": 216.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T11:00",
-          "aqi": 223.0,
+          "aqi": 220.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T12:00",
-          "aqi": 227.0,
+          "aqi": 223.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T13:00",
-          "aqi": 230.0,
+          "aqi": 226.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T14:00",
-          "aqi": 232.0,
+          "aqi": 228.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T15:00",
-          "aqi": 234.0,
+          "aqi": 230.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T16:00",
-          "aqi": 236.0,
+          "aqi": 232.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T17:00",
-          "aqi": 239.0,
+          "aqi": 234.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T18:00",
-          "aqi": 242.0,
+          "aqi": 237.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T19:00",
-          "aqi": 246.0,
+          "aqi": 241.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T20:00",
-          "aqi": 252.0,
+          "aqi": 247.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T21:00",
-          "aqi": 258.0,
+          "aqi": 253.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T22:00",
-          "aqi": 265.0,
+          "aqi": 260.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-23T23:00",
-          "aqi": 273.0,
+          "aqi": 268.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-24T00:00",
-          "aqi": 281.0,
+          "aqi": 275.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-24T01:00",
-          "aqi": 289.0,
+          "aqi": 283.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-24T02:00",
-          "aqi": 297.0,
+          "aqi": 291.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-24T03:00",
-          "aqi": 311.0,
-          "category": "Hazardous"
+          "aqi": 299.0,
+          "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-24T04:00",
-          "aqi": 328.0,
+          "aqi": 313.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T05:00",
-          "aqi": 344.0,
+          "aqi": 328.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T06:00",
-          "aqi": 357.0,
+          "aqi": 341.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T07:00",
-          "aqi": 369.0,
+          "aqi": 354.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T08:00",
-          "aqi": 379.0,
+          "aqi": 365.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T09:00",
-          "aqi": 387.0,
+          "aqi": 373.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T10:00",
-          "aqi": 390.0,
+          "aqi": 379.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T11:00",
-          "aqi": 391.0,
+          "aqi": 385.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T12:00",
-          "aqi": 393.0,
+          "aqi": 390.0,
           "category": "Hazardous"
         },
         {
@@ -709,172 +709,172 @@
         },
         {
           "timestamp": "2026-12-24T14:00",
-          "aqi": 397.0,
+          "aqi": 400.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T15:00",
-          "aqi": 397.0,
+          "aqi": 404.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T16:00",
-          "aqi": 397.0,
+          "aqi": 406.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T17:00",
-          "aqi": 396.0,
+          "aqi": 409.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T18:00",
-          "aqi": 395.0,
+          "aqi": 412.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T19:00",
-          "aqi": 394.0,
+          "aqi": 413.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T20:00",
-          "aqi": 391.0,
+          "aqi": 414.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T21:00",
-          "aqi": 386.0,
+          "aqi": 413.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T22:00",
-          "aqi": 378.0,
+          "aqi": 411.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-24T23:00",
-          "aqi": 367.0,
+          "aqi": 406.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-25T00:00",
-          "aqi": 354.0,
+          "aqi": 399.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-25T01:00",
-          "aqi": 339.0,
+          "aqi": 389.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-25T02:00",
-          "aqi": 323.0,
+          "aqi": 375.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-25T03:00",
-          "aqi": 304.0,
+          "aqi": 359.0,
           "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-25T04:00",
-          "aqi": 292.0,
-          "category": "Very Unhealthy"
+          "aqi": 341.0,
+          "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-25T05:00",
-          "aqi": 281.0,
-          "category": "Very Unhealthy"
+          "aqi": 323.0,
+          "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-25T06:00",
-          "aqi": 271.0,
-          "category": "Very Unhealthy"
+          "aqi": 306.0,
+          "category": "Hazardous"
         },
         {
           "timestamp": "2026-12-25T07:00",
-          "aqi": 261.0,
+          "aqi": 293.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-25T08:00",
-          "aqi": 251.0,
+          "aqi": 283.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-25T09:00",
-          "aqi": 242.0,
+          "aqi": 274.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-25T10:00",
-          "aqi": 233.0,
+          "aqi": 264.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-25T11:00",
-          "aqi": 225.0,
+          "aqi": 256.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-25T12:00",
-          "aqi": 218.0,
+          "aqi": 248.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-25T13:00",
-          "aqi": 212.0,
+          "aqi": 241.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-25T14:00",
-          "aqi": 207.0,
+          "aqi": 235.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-25T15:00",
-          "aqi": 202.0,
+          "aqi": 229.0,
           "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-25T16:00",
-          "aqi": 199.0,
-          "category": "Unhealthy"
+          "aqi": 224.0,
+          "category": "Very Unhealthy"
         },
         {
           "timestamp": "2026-12-25T17:00",
+          "aqi": 218.0,
+          "category": "Very Unhealthy"
+        },
+        {
+          "timestamp": "2026-12-25T18:00",
+          "aqi": 211.0,
+          "category": "Very Unhealthy"
+        },
+        {
+          "timestamp": "2026-12-25T19:00",
+          "aqi": 202.0,
+          "category": "Very Unhealthy"
+        },
+        {
+          "timestamp": "2026-12-25T20:00",
           "aqi": 195.0,
           "category": "Unhealthy"
         },
         {
-          "timestamp": "2026-12-25T18:00",
-          "aqi": 191.0,
-          "category": "Unhealthy"
-        },
-        {
-          "timestamp": "2026-12-25T19:00",
-          "aqi": 186.0,
-          "category": "Unhealthy"
-        },
-        {
-          "timestamp": "2026-12-25T20:00",
-          "aqi": 181.0,
-          "category": "Unhealthy"
-        },
-        {
           "timestamp": "2026-12-25T21:00",
-          "aqi": 175.0,
+          "aqi": 188.0,
           "category": "Unhealthy"
         },
         {
           "timestamp": "2026-12-25T22:00",
-          "aqi": 170.0,
+          "aqi": 180.0,
           "category": "Unhealthy"
         },
         {
           "timestamp": "2026-12-25T23:00",
-          "aqi": 165.0,
+          "aqi": 174.0,
           "category": "Unhealthy"
         }
       ]
